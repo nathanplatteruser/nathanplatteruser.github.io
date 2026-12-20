@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Platter Analytics Co. | AI and data consulting</title><meta name="description" content="Estimate the cost of repetitive work and plan a small pilot with Nathan Platter."><link rel="canonical" href="https://nathanplatteruser.github.io/consulting.html">
+<meta property="og:title" content="Platter Analytics Co. | AI and data consulting"><meta property="og:description" content="Estimate the cost of repetitive work and plan a small pilot with Nathan Platter."><meta property="og:url" content="https://nathanplatteruser.github.io/consulting.html"><meta property="og:type" content="website">
+<link rel="stylesheet" href="assets/platter.css"></head><body>
+<header><a class="logo" href="./"><b>N</b> Platter Analytics Co.</a><nav aria-label="Primary"><a href="consulting.html">Consulting</a><a href="./#now">Software</a><a href="./#engage">Speaking</a><a href="./#socials">Contact</a></nav></header>
+<main><section class="hero"><div><p class="tag">Platter Analytics Co. / Nathan Platter</p><h1>What’s eating up <em>your week?</em></h1>
+<p class="intro">I help owners and operations teams fix repetitive work. Start with one task, like checking title packets for missing fields or rebuilding the same sales report every Friday.</p>
+<div class="links"><a class="button" href="mailto:nathanplatter@gmail.com?subject=Platter%20Analytics%20project&amp;body=The%20task%20we%20keep%20repeating%20is%20">Describe your task →</a><a href="#process">See the process</a></div></div>
+<aside class="note" id="estimate"><p class="tag">Weekly workload calculator</p><label>Total team hours per week<input type="number" min="0" step="any" id="hours" value="5"></label><label>Hourly labor cost ($)<input type="number" min="0" step="any" id="cost" value="35"></label>
+<output for="hours cost" id="total" aria-live="polite"></output><small>Example inputs. Hours × hourly cost × 52 weeks. This estimates current labor cost. Actual savings depend on how much time you recover and what the change costs.</small></aside></section>
+<section id="process"><p class="tag">Working together</p><h2>One task. One test. Then you decide.</h2><div class="grid">
+<article><span class="num">01 / Walkthrough</span><h3>Show me a typical day</h3><p>We trace one example from start to finish, using made-up or redacted data. You get a map of where time goes and where errors creep in.</p></article>
+<article><span class="num">02 / Pilot</span><h3>Try a smaller change</h3><p>We test a fix on a sample. That might mean a better form, a report that updates itself or an AI draft with a human reviewer.</p></article>
+<article><span class="num">03 / Decision</span><h3>Compare the results</h3><p>We compare time, corrections and ongoing costs. You get a recommendation to expand, adjust or stop.</p></article></div>
+<div class="links"><a class="button" href="https://calendly.com/nathanplatter">Book an introduction →</a><a href="https://www.holdthesend.com/hire-nathan#consulting">Compare project scopes and ROI</a></div></section>
+<section><p class="tag">Customer communication</p><h2>Working on customer follow-up?</h2><p>My software, Hold the Send, helps teams draft and review replies. Take a look before commissioning a custom build.</p><div class="links"><a href="./#now">Explore the products</a><a href="https://www.holdthesend.com/done-for-you">Get setup help</a><a href="./#about">Meet Nathan</a></div></section>
+<script>
+const hours=document.querySelector('#hours'),cost=document.querySelector('#cost'),total=document.querySelector('#total');
+function estimate(){
+ const amount=hours.valueAsNumber*cost.valueAsNumber*52;
+ total.textContent=Number.isFinite(amount)&&hours.validity.valid&&cost.validity.valid?amount.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0})+' / year':'Enter two nonnegative numbers.';
+}
+[hours,cost].forEach(input=>input.addEventListener('input',estimate));
+estimate();
+</script></main>
+<footer id="socials"><span>Nathan Platter, MBA · Lincoln, Nebraska</span><nav aria-label="Contact"><a href="mailto:nathanplatter@gmail.com">Email Nathan</a><a href="https://www.linkedin.com/in/nathan-platter">LinkedIn</a><a href="https://github.com/nathanplatteruser">GitHub</a><a href="https://x.com/nathanplatterwu">X</a></nav></footer></body></html>
